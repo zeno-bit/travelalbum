@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelAlbum: mapa de viajes — Revive tus viajes en el mapa</title>
+    <meta name="description" content="¿Cuántas fotos de viajes no has vuelto a mirar? TravelAlbum encuentra los viajes de tu fototeca y los reproduce siguiendo la ruta que hiciste. No tienes…">
+    <link rel="canonical" href="https://zeno-bit.github.io/travelalbum/es/">
+    <link rel="alternate" hreflang="ko" href="https://zeno-bit.github.io/travelalbum/ko/">
+    <link rel="alternate" hreflang="en" href="https://zeno-bit.github.io/travelalbum/">
+    <link rel="alternate" hreflang="ja" href="https://zeno-bit.github.io/travelalbum/ja/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zeno-bit.github.io/travelalbum/zh-Hans/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://zeno-bit.github.io/travelalbum/zh-Hant/">
+    <link rel="alternate" hreflang="de" href="https://zeno-bit.github.io/travelalbum/de/">
+    <link rel="alternate" hreflang="fr" href="https://zeno-bit.github.io/travelalbum/fr/">
+    <link rel="alternate" hreflang="es" href="https://zeno-bit.github.io/travelalbum/es/">
+    <link rel="alternate" hreflang="it" href="https://zeno-bit.github.io/travelalbum/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://zeno-bit.github.io/travelalbum/pt/">
+    <link rel="alternate" hreflang="ru" href="https://zeno-bit.github.io/travelalbum/ru/">
+    <link rel="alternate" hreflang="id" href="https://zeno-bit.github.io/travelalbum/id/">
+    <link rel="alternate" hreflang="ms" href="https://zeno-bit.github.io/travelalbum/ms/">
+    <link rel="alternate" hreflang="x-default" href="https://zeno-bit.github.io/travelalbum/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TravelAlbum">
+    <meta property="og:title" content="TravelAlbum: mapa de viajes — Revive tus viajes en el mapa">
+    <meta property="og:description" content="¿Cuántas fotos de viajes no has vuelto a mirar? TravelAlbum encuentra los viajes de tu fototeca y los reproduce siguiendo la ruta que hiciste. No tienes…">
+    <meta property="og:url" content="https://zeno-bit.github.io/travelalbum/es/">
+    <meta property="og:image" content="https://zeno-bit.github.io/travelalbum/images/devices-en.jpg">
+    <meta property="og:image:width" content="1515">
+    <meta property="og:image:height" content="816">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TravelAlbum: mapa de viajes — Revive tus viajes en el mapa">
+    <meta name="twitter:description" content="¿Cuántas fotos de viajes no has vuelto a mirar? TravelAlbum encuentra los viajes de tu fototeca y los reproduce siguiendo la ruta que hiciste. No tienes…">
+    <meta name="twitter:image" content="https://zeno-bit.github.io/travelalbum/images/devices-en.jpg">
+    <meta name="apple-itunes-app" content="app-id=6849745483">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" href="../logo.png">
+    <link rel="apple-touch-icon" href="../logo.png">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* 하루 랜딩과 같은 틀, 색만 TravelAlbum(앱의 초록) */
+        :root { --accent: #0f7a68; }
+        @media (prefers-color-scheme: dark) { :root { --accent: #4fc3ab; } }
+        .hook { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
+        .note { text-align: center; color: var(--text-soft); font-size: 0.9rem; margin-top: 32px; }
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "TravelAlbum", "alternateName": "TravelAlbum: mapa de viajes", "description": "TravelAlbum encuentra los viajes de tu fototeca y los reproduce siguiendo la ruta que hiciste. No tienes que ordenar nada ni crear álbumes.", "url": "https://zeno-bit.github.io/travelalbum/es/", "inLanguage": "es", "image": "https://zeno-bit.github.io/travelalbum/logo.png", "screenshot": "https://zeno-bit.github.io/travelalbum/images/devices-en.jpg", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "TravelApplication", "downloadUrl": "https://apps.apple.com/app/id6849745483", "installUrl": "https://apps.apple.com/app/id6849745483", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "zeno"}, "featureList": ["ENCUENTRA TUS VIAJES", "REPRODUCE LA RUTA", "DÍA A DÍA", "REPASA TU AÑO", "COMPARTE UN VÍDEO"]}</script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="https://zeno-bit.github.io/travelalbum/es/" class="logo">
+                <img src="../logo.png" alt="" class="app-logo" width="32" height="32">
+                <span>TravelAlbum</span>
+            </a>
+            <nav>
+                <a href="#features" class="nav-link">Funciones</a>
+                <a href="#privacy" class="nav-link">Privacidad</a>
+                <a href="../privacy-policy.html" class="nav-link">Política</a>
+                <select id="lang" aria-label="Language">
+                    <option value="ko/">한국어</option>
+                    <option value="./">English</option>
+                    <option value="ja/">日本語</option>
+                    <option value="zh-Hans/">简体中文</option>
+                    <option value="zh-Hant/">繁體中文</option>
+                    <option value="de/">Deutsch</option>
+                    <option value="fr/">Français</option>
+                    <option value="es/" selected>Español</option>
+                    <option value="it/">Italiano</option>
+                    <option value="pt/">Português</option>
+                    <option value="ru/">Русский</option>
+                    <option value="id/">Bahasa Indonesia</option>
+                    <option value="ms/">Bahasa Melayu</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <img src="../logo.png" alt="TravelAlbum" class="app-icon app-logo" width="128" height="128">
+                <h1>TravelAlbum</h1>
+                <p class="tagline">Revive tus viajes en el mapa</p>
+                <p class="intro hook">¿Cuántas fotos de viajes no has vuelto a mirar?</p>
+                <p class="intro">TravelAlbum encuentra los viajes de tu fototeca y los reproduce siguiendo la ruta que hiciste. No tienes que ordenar nada ni crear álbumes.</p>
+                <div class="cta-group">
+                    <a href="https://apps.apple.com/app/id6849745483" class="btn btn-primary">Descargar en el App Store</a>
+                    <a href="#features" class="btn btn-secondary">Ver funciones</a>
+                </div>
+                <p class="platform-note">iPhone · iPad · Mac · Gratis · Sin anuncios</p>
+                <img src="../images/devices-en.jpg" width="1515" height="816" alt="TravelAlbum — Revive tus viajes en el mapa" class="hero-devices">
+            </div>
+        </section>
+
+        <section id="features" class="alt">
+            <div class="container">
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🧭</div>
+                        <h3 class="caps">ENCUENTRA TUS VIAJES</h3>
+                        <p>Con la fecha y la ubicación de tus fotos, TravelAlbum agrupa los periodos en los que pasaste al menos una noche fuera de casa. También añade el nombre, las fechas y los lugares donde estuviste. Cuando vuelvas de un viaje, abre la app y aparecerá en la lista.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🗺️</div>
+                        <h3 class="caps">REPRODUCE LA RUTA</h3>
+                        <p>El mapa avanza por tu ruta mientras las fotos aparecen en el orden en que las hiciste, desde el vuelo sobre el mar hasta las calles que recorriste. Si hiciste varias fotos parecidas seguidas, solo verás una. También puedes reproducirlas todas.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">📅</div>
+                        <h3 class="caps">DÍA A DÍA</h3>
+                        <p>Mira dónde estuviste cada día, con el mapa y las fotos juntos. Empieza a reproducir desde la foto que quieras.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🗓️</div>
+                        <h3 class="caps">REPASA TU AÑO</h3>
+                        <p>Los lugares que visitaste y los días que pasaste viajando, en una sola página.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🎬</div>
+                        <h3 class="caps">COMPARTE UN VÍDEO</h3>
+                        <p>Convierte un viaje en un vídeo vertical corto con tu ruta y tus fotos. Cualquiera puede verlo sin la app.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy">
+            <div class="container">
+                <div class="privacy-callout">
+                    <h2 class="caps">TUS FOTOS NUNCA SE SUBEN</h2>
+                    <p>Los viajes se buscan por completo en tu dispositivo. Sin cuenta y sin anuncios. Los nombres de los lugares y los mapas vienen de Mapas de Apple. Las estadísticas de uso nunca incluyen tus fotos ni los lugares que visitaste, y puedes desactivarlas cuando quieras en Ajustes.</p>
+                    <div class="privacy-points">
+                        <div class="privacy-point">
+                            <strong>Análisis de fotos</strong>
+                            <span>Solo en tu dispositivo</span>
+                        </div>
+                        <div class="privacy-point">
+                            <strong>Mapas y nombres de lugares</strong>
+                            <span>Mapas de Apple</span>
+                        </div>
+                        <div class="privacy-point">
+                            <strong>Cuenta</strong>
+                            <span>Sin registro ni inicio de sesión</span>
+                        </div>
+                        <div class="privacy-point">
+                            <strong>Anuncios</strong>
+                            <span>Ninguno</span>
+                        </div>
+                        <div class="privacy-point">
+                            <strong>Rastreo entre apps</strong>
+                            <span>Ninguno (sin IDFA)</span>
+                        </div>
+                        <div class="privacy-point">
+                            <strong>Datos de análisis</strong>
+                            <span>Anónimos · se pueden desactivar en Ajustes</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="note">TravelAlbum necesita fotos con ubicación para encontrar tus viajes.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>
+                <a href="../privacy-policy.html">Política de privacidad</a>
+                <a href="mailto:twoface4@yahoo.co.kr">Contacto</a>
+            </p>
+            <p style="margin-top: 16px;">© 2026 zeno. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        var KEY = 'ta-lang';
+        var sel = document.getElementById('lang');
+        sel.addEventListener('change', function () {
+            var v = sel.value, code = v === './' ? 'en' : v.replace('/', '');
+            try { localStorage.setItem(KEY, code); } catch (e) {}
+            location.href = '../' + (v === './' ? '?stay' : v);
+        });
+    })();
+    </script>
+</body>
+</html>

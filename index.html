@@ -1,13 +1,38 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TravelAlbum: 여행 사진 지도</title>
-    <meta name="description" content="사진첩 속 여행을 지도 위에서 다시. TravelAlbum은 사진첩에서 여행을 찾아, 다닌 길을 따라 다시 보여 줍니다. 사진을 고르거나 앨범을 만들 필요가 없어요.">
-    <meta property="og:title" content="TravelAlbum: 여행 사진 지도">
-    <meta property="og:description" content="사진첩 속 여행을 지도 위에서 다시. TravelAlbum은 사진첩에서 여행을 찾아, 다닌 길을 따라 다시 보여 줍니다. 사진을 고르거나 앨범을 만들 필요가 없어요.">
-    <meta property="og:image" content="https://zeno-bit.github.io/travelalbum/logo.png">
+    <title>TravelAlbum: Trip Photo Map — Replay your trips on a map</title>
+    <meta name="description" content="How many trip photos have you never looked at again? TravelAlbum finds the trips in your photo library and replays them along the route you took. There is…">
+    <link rel="canonical" href="https://zeno-bit.github.io/travelalbum/">
+    <link rel="alternate" hreflang="ko" href="https://zeno-bit.github.io/travelalbum/ko/">
+    <link rel="alternate" hreflang="en" href="https://zeno-bit.github.io/travelalbum/">
+    <link rel="alternate" hreflang="ja" href="https://zeno-bit.github.io/travelalbum/ja/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zeno-bit.github.io/travelalbum/zh-Hans/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://zeno-bit.github.io/travelalbum/zh-Hant/">
+    <link rel="alternate" hreflang="de" href="https://zeno-bit.github.io/travelalbum/de/">
+    <link rel="alternate" hreflang="fr" href="https://zeno-bit.github.io/travelalbum/fr/">
+    <link rel="alternate" hreflang="es" href="https://zeno-bit.github.io/travelalbum/es/">
+    <link rel="alternate" hreflang="it" href="https://zeno-bit.github.io/travelalbum/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://zeno-bit.github.io/travelalbum/pt/">
+    <link rel="alternate" hreflang="ru" href="https://zeno-bit.github.io/travelalbum/ru/">
+    <link rel="alternate" hreflang="id" href="https://zeno-bit.github.io/travelalbum/id/">
+    <link rel="alternate" hreflang="ms" href="https://zeno-bit.github.io/travelalbum/ms/">
+    <link rel="alternate" hreflang="x-default" href="https://zeno-bit.github.io/travelalbum/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TravelAlbum">
+    <meta property="og:title" content="TravelAlbum: Trip Photo Map — Replay your trips on a map">
+    <meta property="og:description" content="How many trip photos have you never looked at again? TravelAlbum finds the trips in your photo library and replays them along the route you took. There is…">
+    <meta property="og:url" content="https://zeno-bit.github.io/travelalbum/">
+    <meta property="og:image" content="https://zeno-bit.github.io/travelalbum/images/devices-en.jpg">
+    <meta property="og:image:width" content="1515">
+    <meta property="og:image:height" content="816">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TravelAlbum: Trip Photo Map — Replay your trips on a map">
+    <meta name="twitter:description" content="How many trip photos have you never looked at again? TravelAlbum finds the trips in your photo library and replays them along the route you took. There is…">
+    <meta name="twitter:image" content="https://zeno-bit.github.io/travelalbum/images/devices-en.jpg">
     <meta name="apple-itunes-app" content="app-id=6849745483">
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -21,32 +46,33 @@
         .hook { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
         .note { text-align: center; color: var(--text-soft); font-size: 0.9rem; margin-top: 32px; }
     </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "TravelAlbum", "alternateName": "TravelAlbum: Trip Photo Map", "description": "TravelAlbum finds the trips in your photo library and replays them along the route you took. There is nothing to sort and no album to make.", "url": "https://zeno-bit.github.io/travelalbum/", "inLanguage": "en", "image": "https://zeno-bit.github.io/travelalbum/logo.png", "screenshot": "https://zeno-bit.github.io/travelalbum/images/devices-en.jpg", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "TravelApplication", "downloadUrl": "https://apps.apple.com/app/id6849745483", "installUrl": "https://apps.apple.com/app/id6849745483", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "zeno"}, "featureList": ["FINDS YOUR TRIPS FOR YOU", "REPLAYS THE ROUTE", "DAY BY DAY", "LOOK BACK ON YOUR YEAR", "SHARE A VIDEO"]}</script>
 </head>
 <body>
     <header>
         <div class="container">
-            <a href="./" class="logo">
-                <img src="logo.png" alt="" class="app-logo">
-                <span data-i18n="brand">TravelAlbum</span>
+            <a href="https://zeno-bit.github.io/travelalbum/" class="logo">
+                <img src="logo.png" alt="" class="app-logo" width="32" height="32">
+                <span>TravelAlbum</span>
             </a>
             <nav>
-                <a href="#features" class="nav-link" data-i18n="nav_features">기능</a>
-                <a href="#privacy" class="nav-link" data-i18n="nav_privacy">개인정보</a>
-                <a href="privacy-policy.html" class="nav-link" data-i18n="nav_policy">정책</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#privacy" class="nav-link">Privacy</a>
+                <a href="privacy-policy.html" class="nav-link">Policy</a>
                 <select id="lang" aria-label="Language">
-                    <option value="ko">한국어</option>
-                    <option value="en">English</option>
-                    <option value="ja">日本語</option>
-                    <option value="zh-Hans">简体中文</option>
-                    <option value="zh-Hant">繁體中文</option>
-                    <option value="de">Deutsch</option>
-                    <option value="fr">Français</option>
-                    <option value="es">Español</option>
-                    <option value="it">Italiano</option>
-                    <option value="pt">Português</option>
-                    <option value="ru">Русский</option>
-                    <option value="id">Bahasa Indonesia</option>
-                    <option value="ms">Bahasa Melayu</option>
+                    <option value="ko/">한국어</option>
+                    <option value="./" selected>English</option>
+                    <option value="ja/">日本語</option>
+                    <option value="zh-Hans/">简体中文</option>
+                    <option value="zh-Hant/">繁體中文</option>
+                    <option value="de/">Deutsch</option>
+                    <option value="fr/">Français</option>
+                    <option value="es/">Español</option>
+                    <option value="it/">Italiano</option>
+                    <option value="pt/">Português</option>
+                    <option value="ru/">Русский</option>
+                    <option value="id/">Bahasa Indonesia</option>
+                    <option value="ms/">Bahasa Melayu</option>
                 </select>
             </nav>
         </div>
@@ -55,47 +81,47 @@
     <main>
         <section class="hero">
             <div class="container">
-                <img src="logo.png" alt="" class="app-icon app-logo">
-                <h1 data-i18n="brand">TravelAlbum</h1>
-                <p class="tagline" data-i18n="subtitle">사진첩 속 여행을 지도 위에서 다시</p>
-                <p class="intro hook" data-i18n="hook">찍어 두고 다시 안 본 여행 사진, 많지 않나요?</p>
-                <p class="intro" data-i18n="intro">TravelAlbum은 사진첩에서 여행을 찾아, 다닌 길을 따라 다시 보여 줍니다. 사진을 고르거나 앨범을 만들 필요가 없어요.</p>
+                <img src="logo.png" alt="TravelAlbum" class="app-icon app-logo" width="128" height="128">
+                <h1>TravelAlbum</h1>
+                <p class="tagline">Replay your trips on a map</p>
+                <p class="intro hook">How many trip photos have you never looked at again?</p>
+                <p class="intro">TravelAlbum finds the trips in your photo library and replays them along the route you took. There is nothing to sort and no album to make.</p>
                 <div class="cta-group">
-                    <a href="https://apps.apple.com/app/id6849745483" class="btn btn-primary" data-i18n="cta">App Store에서 다운로드</a>
-                    <a href="#features" class="btn btn-secondary" data-i18n="cta2">기능 살펴보기</a>
+                    <a href="https://apps.apple.com/app/id6849745483" class="btn btn-primary">Download on the App Store</a>
+                    <a href="#features" class="btn btn-secondary">See features</a>
                 </div>
-                <p class="platform-note" data-i18n="platform">iPhone · iPad · Mac · 무료 · 광고 없음</p>
-                <img src="images/devices-ko.jpg" width="1515" height="816" alt="" class="hero-devices" id="devices">
+                <p class="platform-note">iPhone · iPad · Mac · Free · No ads</p>
+                <img src="images/devices-en.jpg" width="1515" height="816" alt="TravelAlbum — Replay your trips on a map" class="hero-devices">
             </div>
         </section>
 
         <section id="features" class="alt">
             <div class="container">
-                <div class="features" id="cards">
+                <div class="features">
                     <div class="feature-card">
-                        <div class="feature-icon">🧭</div>
-                        <h3>여행을 알아서 찾아요</h3>
-                        <p>사진의 날짜와 위치를 보고 집을 떠나 하룻밤 이상 묵은 때를 여행으로 묶습니다. 이름과 날짜, 머문 곳도 채워 드려요. 새로 다녀온 여행은 앱을 열면 목록에 올라옵니다.</p>
+                        <div class="feature-icon" aria-hidden="true">🧭</div>
+                        <h3 class="caps">FINDS YOUR TRIPS FOR YOU</h3>
+                        <p>Using the dates and locations of your photos, TravelAlbum groups the times you spent a night or more away from home. It fills in the name, the dates and the places you stayed. When you come back from a new trip, just open the app and it joins the list.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">🗺️</div>
-                        <h3>다닌 길을 따라 재생해요</h3>
-                        <p>지도가 그날의 길을 따라 움직이고, 사진이 찍은 순서대로 나옵니다. 비행기로 건넌 바다도, 걸어 다닌 골목도 그대로 이어져요. 비슷하게 연달아 찍은 사진은 한 장만 골라 보여 줍니다. 모두 볼 수도 있어요.</p>
+                        <div class="feature-icon" aria-hidden="true">🗺️</div>
+                        <h3 class="caps">REPLAYS THE ROUTE</h3>
+                        <p>The map moves along your route while your photos appear in the order you took them, from the flight over the sea to the streets you walked. When you took several similar shots in a row, you see just one. You can also play every photo.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">📅</div>
-                        <h3>날짜별로 다시 봐요</h3>
-                        <p>하루에 어디를 들렀는지 지도와 사진으로 함께 봅니다. 보고 싶은 사진부터 재생할 수도 있어요.</p>
+                        <div class="feature-icon" aria-hidden="true">📅</div>
+                        <h3 class="caps">DAY BY DAY</h3>
+                        <p>See where you went each day, with the map and photos together. Start playing from any photo you like.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">🗓️</div>
-                        <h3>한 해를 돌아봐요</h3>
-                        <p>올해 간 곳과 여행한 날을 한 장에 모아 봅니다.</p>
+                        <div class="feature-icon" aria-hidden="true">🗓️</div>
+                        <h3 class="caps">LOOK BACK ON YOUR YEAR</h3>
+                        <p>See the places you visited and the days you spent traveling on a single page.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">🎬</div>
-                        <h3>영상으로 나눠요</h3>
-                        <p>다닌 길과 사진을 짧은 세로 영상으로 만들어 보내세요. 받는 사람은 앱이 없어도 볼 수 있어요.</p>
+                        <div class="feature-icon" aria-hidden="true">🎬</div>
+                        <h3 class="caps">SHARE A VIDEO</h3>
+                        <p>Turn a trip into a short vertical video of your route and photos. Anyone can watch it without the app.</p>
                     </div>
                 </div>
             </div>
@@ -104,36 +130,36 @@
         <section id="privacy">
             <div class="container">
                 <div class="privacy-callout">
-                    <h2 data-i18n="privacyTitle">사진은 어디에도 올리지 않아요</h2>
-                    <p data-i18n="privacyBody">여행을 찾는 일은 모두 기기 안에서 합니다. 가입도 광고도 없습니다. 장소 이름과 지도는 Apple 지도에서 받아 오고, 사용 통계에는 사진이나 다녀온 장소가 들어가지 않으며, 설정에서 언제든 끌 수 있습니다.</p>
-                    <div class="privacy-points" id="points">
+                    <h2 class="caps">YOUR PHOTOS ARE NEVER UPLOADED</h2>
+                    <p>Trips are found entirely on your device. No account, no ads. Place names and maps come from Apple Maps, and usage statistics never include your photos or the places you went. You can turn them off anytime in Settings.</p>
+                    <div class="privacy-points">
                         <div class="privacy-point">
-                            <strong>사진 분석</strong>
-                            <span>기기 안에서만</span>
+                            <strong>Photo analysis</strong>
+                            <span>On your device only</span>
                         </div>
                         <div class="privacy-point">
-                            <strong>지도·장소 이름</strong>
-                            <span>Apple 지도</span>
+                            <strong>Maps &amp; place names</strong>
+                            <span>Apple Maps</span>
                         </div>
                         <div class="privacy-point">
-                            <strong>계정</strong>
-                            <span>가입·로그인 불필요</span>
+                            <strong>Account</strong>
+                            <span>No sign-up or login</span>
                         </div>
                         <div class="privacy-point">
-                            <strong>광고</strong>
-                            <span>없음</span>
+                            <strong>Ads</strong>
+                            <span>None</span>
                         </div>
                         <div class="privacy-point">
-                            <strong>크로스앱 추적</strong>
-                            <span>없음 (IDFA 미사용)</span>
+                            <strong>Cross-app tracking</strong>
+                            <span>None (no IDFA)</span>
                         </div>
                         <div class="privacy-point">
-                            <strong>분석 데이터</strong>
-                            <span>익명 · 설정에서 끌 수 있음</span>
+                            <strong>Analytics</strong>
+                            <span>Anonymous · can be turned off in Settings</span>
                         </div>
                     </div>
                 </div>
-                <p class="note" data-i18n="note">위치가 저장된 사진이 있어야 여행을 찾을 수 있습니다.</p>
+                <p class="note">TravelAlbum needs photos with location data to find your trips.</p>
             </div>
         </section>
     </main>
@@ -141,80 +167,37 @@
     <footer>
         <div class="container">
             <p>
-                <a href="privacy-policy.html" data-i18n="policy">개인정보처리방침</a>
-                <a href="mailto:twoface4@yahoo.co.kr" data-i18n="contact">문의</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="mailto:twoface4@yahoo.co.kr">Contact</a>
             </p>
             <p style="margin-top: 16px;">© 2026 zeno. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="i18n.js"></script>
     <script>
     (function () {
-        var T = window.TA_I18N, ICONS = ['🧭', '🗺️', '📅', '🗓️', '🎬'];
-        var ALIAS = { 'zh-cn': 'zh-Hans', 'zh-sg': 'zh-Hans', 'zh-tw': 'zh-Hant', 'zh-hk': 'zh-Hant', 'zh-mo': 'zh-Hant' };
-        function match(tag) {
-            if (!tag) return null;
-            var t = tag.toLowerCase();
-            if (ALIAS[t]) return ALIAS[t];
-            if (t.indexOf('zh-hant') === 0) return 'zh-Hant';
-            if (t.indexOf('zh') === 0) return 'zh-Hans';
-            var base = t.split('-')[0];
-            return T[base] ? base : null;
-        }
-        function pick() {
-            var q = new URLSearchParams(location.search).get('lang');
-            if (q && match(q)) return match(q);
-            try { var s = localStorage.getItem('ta-lang'); if (s && T[s]) return s; } catch (e) {}
-            var langs = navigator.languages || [navigator.language];
-            for (var i = 0; i < langs.length; i++) { var m = match(langs[i]); if (m) return m; }
-            return 'en';
-        }
-        function el(tag, cls, text) {
-            var n = document.createElement(tag);
-            if (cls) n.className = cls;
-            if (text != null) n.textContent = text;
-            return n;
-        }
-        // 영문권 스토어 제목은 대문자 — 웹에선 작은 라벨 스타일로
-        function caps(node) {
-            var s = node.textContent;
-            node.classList.toggle('caps', /\p{Lu}/u.test(s) && s === s.toUpperCase());
-        }
-        function render(lang) {
-            var d = T[lang];
-            document.documentElement.lang = lang;
-            document.title = d.name;
-            document.querySelector('meta[name=description]').content = d.subtitle + '. ' + d.intro;
-            document.querySelectorAll('[data-i18n]').forEach(function (n) { n.textContent = d[n.dataset.i18n]; });
-            var cards = document.getElementById('cards'); cards.textContent = '';
-            d.cards.forEach(function (c, i) {
-                var card = el('div', 'feature-card');
-                card.appendChild(el('div', 'feature-icon', ICONS[i]));
-                card.appendChild(el('h3', null, c.h));
-                card.appendChild(el('p', null, c.p));
-                cards.appendChild(card);
-            });
-            var pts = document.getElementById('points'); pts.textContent = '';
-            d.points.forEach(function (p) {
-                var n = el('div', 'privacy-point');
-                n.appendChild(el('strong', null, p[0]));
-                n.appendChild(el('span', null, p[1]));
-                pts.appendChild(n);
-            });
-            document.querySelectorAll('.feature-card h3, h2').forEach(caps);
-            // 화면 그림(스토어 스크린샷)은 한국어·일본어·영어만 있다
-            var dev = document.getElementById('devices');
-            dev.src = 'images/devices-' + (lang === 'ko' || lang === 'ja' ? lang : 'en') + '.jpg';
-            dev.alt = d.cards[1].h;
-            document.getElementById('lang').value = lang;
+        var KEY = 'ta-lang';
+        var codes = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "it", "pt", "ru", "id", "ms"];
+        if (!/[?&]stay/.test(location.search)) {
+            var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+            var want = saved;
+            if (!want) {
+                var langs = navigator.languages || [navigator.language];
+                for (var i = 0; i < langs.length && !want; i++) {
+                    var t = (langs[i] || '').toLowerCase();
+                    if (/^zh-(hant|tw|hk|mo)/.test(t)) want = 'zh-Hant';
+                    else if (/^zh/.test(t)) want = 'zh-Hans';
+                    else if (codes.indexOf(t.split('-')[0]) >= 0) want = t.split('-')[0];
+                }
+            }
+            if (want && want !== 'en' && codes.indexOf(want) >= 0) location.replace(want + '/' + location.hash);
         }
         var sel = document.getElementById('lang');
         sel.addEventListener('change', function () {
-            try { localStorage.setItem('ta-lang', sel.value); } catch (e) {}
-            render(sel.value);
+            var v = sel.value, code = v === './' ? 'en' : v.replace('/', '');
+            try { localStorage.setItem(KEY, code); } catch (e) {}
+            location.href = '' + (v === './' ? '?stay' : v);
         });
-        render(pick());
     })();
     </script>
 </body>
